@@ -12,6 +12,14 @@ Netlify 使用仓库预生成的验收样例，可查看风险总览、问题簇
 
 完整 Python/FastAPI 工作台可按本地教程运行，任务保存在本机 JSON 文件中。原有 Vercel 部署继续提供临时预览，使用临时存储，创建或跳转后也可能读不到任务，中国大陆网络环境可能无法访问。[PostgreSQL PR #14](https://github.com/Rayna-RRR/feedback-triage-agent/pull/14) 尚未合并，云端数据库尚未验收。
 
+## Quick demo in English
+
+1. Open the [interactive demo](https://rayna-release-feedback-workbench.netlify.app/) and select the sample observation task.
+2. Open an issue cluster and read one piece of source feedback alongside its risk assessment.
+3. Switch to the follow-up comparison and check how the issue’s count, share, and status changed.
+
+The interface is in Chinese. The demo uses sample data, and review previews reset on reload. See the [local setup guide](docs/usage.md) to import feedback and save reviews.
+
 ## 界面预览
 
 README 中的原始验收截图继续保存在 `artifacts/acceptance_v1.0/screenshots/`，不覆盖、不替换。本次视觉收口后的截图将单独放在 `artifacts/v1.0_visual_closure/screenshots/`，用于区分“原始验收材料”和“当前界面预览”。
