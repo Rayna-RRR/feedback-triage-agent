@@ -3,7 +3,7 @@
 ## 1. load_feedback
 
 - 状态: success
-- 输入摘要: path=/Users/rayna/Documents/job/projects/AI_Release_Feedback_Risk_Radar/feedback-triage-agent/artifacts/acceptance_v1.0/data/baseline_48h.csv, ask_parser=rules
+- 输入摘要: path=artifacts/acceptance_v1.0/data/baseline_48h.csv, ask_parser=rules
 - 输出摘要: loaded 30 rows, 7 columns
 - warnings: 无
 - 下一步动作: validate_schema
